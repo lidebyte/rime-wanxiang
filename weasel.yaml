@@ -108,7 +108,7 @@ style:
   enhanced_position: true  # 无法定位候选框时，在窗口左上角显示候选框：true；false
   display_tray_icon: false  # 托盘显示独立于语言栏的额外图标：true；false
   antialias_mode: default  # 次像素反锯齿设定：default；force_dword；cleartype；grayscale；aliased
-  candidate_abbreviate_length: 0  # 完整显示 /tj 等多行候选。正数会在换行排版前截断长候选
+  candidate_abbreviate_length: 30  # 候选项略写，超过此数字则用省略号代替。设置为 0 则不启用此功能
   # mouse_hover_ms: 0                      # ! 已弃用。鼠标悬停选词响应时间（ms），设置为 0 时禁用该功能
   hover_type: semi_hilite  # 鼠标在候选窗口悬停时：none（无动作）；hilite（选中鼠标下的候选）；semi_hilite（高亮鼠标下的候选）
 
